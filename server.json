@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-emvco-mena-qr",
+  "description": "MENA EMVCo Merchant Payment QR inspector & generator (Egypt Meeza/InstaPay, Saudi mada, UAE Jaywan).",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-emvco-mena-qr",
+    "source": "github"
+  }
+}

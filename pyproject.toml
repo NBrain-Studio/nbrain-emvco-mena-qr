@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-emvco-mena-qr"
+version = "1.0.0"
+description = "Open-source MENA EMVCo Merchant Payment QR parser, generator, CRC-16/CCITT-FALSE verifier, and MCP server for Egypt Meeza/InstaPay, Saudi mada, UAE Jaywan, Bahrain, Oman, and Jordan."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Eng. Nadeem Mohamed Badr Eldin", email = "nadeem@nbra.in"}]
+keywords = ["emvco", "instapay", "meeza", "mada", "jaywan", "qr-code", "tlv", "crc16", "fintech", "mcp"]
+
+[project.urls]
+Homepage = "https://nbra.in/labs/emvco-qr"
+Author = "https://nadeembadr.com"
+Repository = "https://github.com/NBrain-Studio/nbrain-emvco-mena-qr"
+
+[project.scripts]
+nbrain-emvco-qr-mcp = "nbrain_emvco_qr.mcp_server:main"
